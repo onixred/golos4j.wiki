@@ -12,6 +12,23 @@
 * Универсальный инструмент для взаимодействия с блокчейном;
 * Простота написания программ на java с взаимодействием голоса.
 
+Как подключить библиотеку в maven
+```
+<repository>
+	<id>golos4j-mvn-repo</id>
+	<url>https://raw.github.com/onixred/golos4j/mvn-repo/</url>
+	<snapshots>
+	<enabled>true</enabled>
+	<updatePolicy>always</updatePolicy>
+	</snapshots>
+</repository>
+<dependency>
+	<groupId>ru.maksimov.andrey</groupId>
+	<artifactId>golos4j</artifactId>
+	<version>0.0.6</version>
+</dependency>
+```
+
 Примеры
 Получить историю аккаунта onixred с 1590 два элемента (limit = 2)  
 ```
